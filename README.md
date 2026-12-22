@@ -3,7 +3,7 @@
 Selected work by **Cəmil Mehdiyev**, Baku, Azerbaijan.
 
 > **© 2026 Cəmil Mehdiyev. All rights reserved.**
-> Everything on this page — the CupFast images, the BizFlow and Günlük AI Köməkçi screenshots and covers, the designs and the code they show — is my work and is shown here for viewing only. Downloading, copying, screenshotting for reuse, editing, reposting, or any commercial or non-commercial use is **not permitted** without my written permission. See [LICENSE](LICENSE).
+> Everything on this page — the CupFast images, the Black Cat of Baku video, the BizFlow and Günlük AI Köməkçi screenshots and covers, the designs and the code they show — is my work and is shown here for viewing only. Downloading, copying, screenshotting for reuse, editing, reposting, or any commercial or non-commercial use is **not permitted** without my written permission. See [LICENSE](LICENSE).
 
 ---
 
@@ -49,6 +49,17 @@ Built as an interactive web app with Claude.
 | <a href="images/ai-assistant/home.jpg"><img src="images/ai-assistant/home.jpg" alt="Home screen with Baku card" width="140"></a> | <a href="images/ai-assistant/motiv.jpg"><img src="images/ai-assistant/motiv.jpg" alt="Morning motivation section" width="140"></a> | <a href="images/ai-assistant/crypto.jpg"><img src="images/ai-assistant/crypto.jpg" alt="Crypto exchange section" width="140"></a> | <a href="images/ai-assistant/dark.jpg"><img src="images/ai-assistant/dark.jpg" alt="Home screen in dark theme" width="140"></a> |
 
 *Live demo available on request.*
+
+---
+
+### Black Cat of Baku — AI video
+
+<a href="media/black-cat/black-cat-baku.mp4"><img src="media/black-cat/preview.gif" alt="A giant black cat with blue eyes lying beside the Flame Towers in Baku while cars pass by" width="100%"></a>
+
+A short ultra-realistic AI video: a giant black cat with blue eyes rests on a sunny summer hillside next to the Flame Towers, breathing slowly with a small smile, while cars drive past on the road below.
+*Concept, prompt and direction by Cəmil Mehdiyev; generated with AI video tools.*
+
+**[▶ Watch the full video with sound](media/black-cat/black-cat-baku.mp4)** · 10 seconds
 
 ---
 
