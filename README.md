@@ -54,12 +54,12 @@ Built as an interactive web app with Claude.
 
 ### Black Cat of Baku — AI video
 
-<a href="media/black-cat/black-cat-baku.mp4"><img src="media/black-cat/preview.gif" alt="A giant black cat with blue eyes lying beside the Flame Towers in Baku while cars pass by" width="100%"></a>
+<img src="media/black-cat/preview.gif" alt="A giant black cat with blue eyes lying beside the Flame Towers in Baku while cars pass by" width="100%">
 
 A short ultra-realistic AI video: a giant black cat with blue eyes rests on a sunny summer hillside next to the Flame Towers, breathing slowly with a small smile, while cars drive past on the road below.
 *Concept, prompt and direction by Cəmil Mehdiyev; generated with AI video tools.*
 
-**[▶ Watch the full video with sound](media/black-cat/black-cat-baku.mp4)** · 10 seconds
+*10-second video with sound; preview shown without sound. Full version available on request.*
 
 ---
 
