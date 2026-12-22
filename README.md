@@ -20,8 +20,20 @@ A concept ad campaign for **CupFast**, an imagined Baku coffee brand, set agains
 
 ## Other projects
 
-- **BizFlow** — a three-language CRM web app (customers, sales, finance, reports).
-  Code: [jmehdiyevj-lab/CRMproject](https://github.com/jmehdiyevj-lab/CRMproject) · Live: [crmproject1.vercel.app](https://crmproject1.vercel.app/login.html)
+### BizFlow — CRM web app
+
+<a href="https://crmproject1.vercel.app/login.html"><img src="images/bizflow/cover.jpg" alt="BizFlow CRM on laptop and phone" width="100%"></a>
+
+A three-language (Azerbaijani / Russian / English) CRM for small businesses: customers, sales, expenses, monthly reports with Excel and PDF export, admin and view-only roles, and a phone-friendly layout.
+Built with HTML, CSS and JavaScript · Supabase (database and sign-in) · Vercel hosting.
+
+| Dashboard | Reports | Customers | Phone |
+|:---:|:---:|:---:|:---:|
+| <a href="images/bizflow/dash.jpg"><img src="images/bizflow/dash.jpg" alt="BizFlow dashboard" width="220"></a> | <a href="images/bizflow/reports.jpg"><img src="images/bizflow/reports.jpg" alt="BizFlow reports with monthly chart" width="220"></a> | <a href="images/bizflow/cust.jpg"><img src="images/bizflow/cust.jpg" alt="BizFlow customer list" width="220"></a> | <a href="images/bizflow/mobile.jpg"><img src="images/bizflow/mobile.jpg" alt="BizFlow on a phone" width="100"></a> |
+
+**[▶ Open live app](https://crmproject1.vercel.app/login.html)** · **[View code](https://github.com/jmehdiyevj-lab/CRMproject)**
+
+*Screenshots use sample data.*
 
 ---
 
