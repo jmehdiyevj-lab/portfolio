@@ -3,7 +3,7 @@
 Selected work by **Cəmil Mehdiyev**, Baku, Azerbaijan.
 
 > **© 2026 Cəmil Mehdiyev. All rights reserved.**
-> These images are shown here for viewing only. Downloading, copying, editing, reposting or any commercial or non-commercial use is **not permitted** without my written permission. See [LICENSE](LICENSE).
+> Everything on this page — the CupFast images, the BizFlow and Günlük AI Köməkçi screenshots and covers, the designs and the code they show — is my work and is shown here for viewing only. Downloading, copying, screenshotting for reuse, editing, reposting, or any commercial or non-commercial use is **not permitted** without my written permission. See [LICENSE](LICENSE).
 
 ---
 
