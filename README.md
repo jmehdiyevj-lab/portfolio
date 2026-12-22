@@ -37,4 +37,19 @@ Built with HTML, CSS and JavaScript · Supabase (database and sign-in) · Vercel
 
 ---
 
+### Günlük AI Köməkçi — daily AI assistant
+
+<img src="images/ai-assistant/cover.jpg" alt="Günlük AI Köməkçi app on three phones, light and dark theme" width="100%">
+
+A phone-style AI assistant for every day: morning motivation, world and Azerbaijan news, crypto market moves, diet and food tips, and newly opened cafés and shops. Each section has its own AI assistant and four quick-start cards; answers come in Azerbaijani or Russian. The home card shows an animated Baku skyline with the date and a greeting, in light-brown tones with a dark theme.
+Built as an interactive web app with Claude.
+
+| Home | Motivation | Crypto | Dark theme |
+|:---:|:---:|:---:|:---:|
+| <a href="images/ai-assistant/home.jpg"><img src="images/ai-assistant/home.jpg" alt="Home screen with Baku card" width="140"></a> | <a href="images/ai-assistant/motiv.jpg"><img src="images/ai-assistant/motiv.jpg" alt="Morning motivation section" width="140"></a> | <a href="images/ai-assistant/crypto.jpg"><img src="images/ai-assistant/crypto.jpg" alt="Crypto exchange section" width="140"></a> | <a href="images/ai-assistant/dark.jpg"><img src="images/ai-assistant/dark.jpg" alt="Home screen in dark theme" width="140"></a> |
+
+*Live demo available on request.*
+
+---
+
 For licensing or collaboration requests: **jmehdiyevj@gmail.com**
