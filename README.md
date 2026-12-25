@@ -3,7 +3,7 @@
 Selected work by **Cəmil Mehdiyev**, Baku, Azerbaijan.
 
 > **© 2026 Cəmil Mehdiyev. All rights reserved.**
-> Everything on this page — the CupFast images, the Black Cat of Baku video, the BizFlow and Günlük AI Köməkçi screenshots and covers, the designs and the code they show — is my work and is shown here for viewing only. Downloading, copying, screenshotting for reuse, editing, reposting, or any commercial or non-commercial use is **not permitted** without my written permission. See [LICENSE](LICENSE).
+> Everything on this page — the CupFast images, the Black Cat of Baku and Gobustan Night videos, the BizFlow and Günlük AI Köməkçi screenshots and covers, the designs and the code they show — is my work and is shown here for viewing only. Downloading, copying, screenshotting for reuse, editing, reposting, or any commercial or non-commercial use is **not permitted** without my written permission. See [LICENSE](LICENSE).
 
 ---
 
@@ -58,6 +58,17 @@ Built as an interactive web app with Claude.
 
 A short ultra-realistic AI video: a giant black cat with blue eyes rests on a sunny summer hillside next to the Flame Towers, breathing slowly with a small smile, while cars drive past on the road below.
 *Concept, prompt and direction by Cəmil Mehdiyev; generated with AI video tools.*
+
+*10-second video with sound; preview shown without sound. Full version available on request.*
+
+---
+
+### Gobustan Night — AI video
+
+<p align="center"><img src="media/gobustan/preview.gif" alt="Night flight past carved rocks towards smoking mud volcanoes under a starry purple sky with shooting stars" width="320"></p>
+
+A short vertical AI video: the camera glides over cracked earth and dry grass, passes a cliff carved with ancient petroglyphs, and opens onto smoking mud volcanoes under the Milky Way and falling stars.
+*Concept and direction by Cəmil Mehdiyev; generated with AI video tools.*
 
 *10-second video with sound; preview shown without sound. Full version available on request.*
 
